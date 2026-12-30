@@ -1,0 +1,1055 @@
+{
+  "measured_on": "2026-12-29",
+  "lookup_limit": 10,
+  "return_path_values": {
+    "you": "mail leaves from your domain; SPF aligns for DMARC",
+    "own": "the service uses its own bounce domain; DMARC passes via DKIM",
+    "none": "no SPF include needed"
+  },
+  "services": [
+    {
+      "service": "Google Workspace",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:_spf.google.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 4,
+        "ip6_ranges": 6,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/google-workspace"
+    },
+    {
+      "service": "Microsoft 365",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:spf.protection.outlook.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 6,
+        "ip6_ranges": 5,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/microsoft-365"
+    },
+    {
+      "service": "Zoho Mail",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:zohomail.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 9,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:zohomail.eu",
+          "label": "EU data center",
+          "measured": {
+            "dns_lookups": 2,
+            "ip4_ranges": 5,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/zoho-mail"
+    },
+    {
+      "service": "Yandex 360",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:_spf.yandex.net",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 8,
+        "ip4_ranges": 19,
+        "ip6_ranges": 5,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/yandex-360"
+    },
+    {
+      "service": "Fastmail",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:spf.messagingengine.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 3,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/fastmail"
+    },
+    {
+      "service": "Proton Mail",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:_spf.protonmail.ch",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 11,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/proton-mail"
+    },
+    {
+      "service": "iCloud+ Mail",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:icloud.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 5,
+        "ip4_ranges": 16,
+        "ip6_ranges": 8,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/icloud-mail"
+    },
+    {
+      "service": "Rackspace Email",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:emailsrvr.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 7,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/rackspace-email"
+    },
+    {
+      "service": "Titan Email",
+      "category": "Business email (mailboxes)",
+      "spf_include": "include:spf.titan.email",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 4,
+        "ip4_ranges": 66,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/titan-email"
+    },
+    {
+      "service": "Mailchimp",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:servers.mcsv.net",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 3,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/mailchimp"
+    },
+    {
+      "service": "Mailchimp Transactional (Mandrill)",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:spf.mandrillapp.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 12,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/mandrill"
+    },
+    {
+      "service": "Brevo (Sendinblue)",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:spf.brevo.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 10,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:spf.sendinblue.com",
+          "label": "Legacy Sendinblue include",
+          "measured": {
+            "dns_lookups": 1,
+            "ip4_ranges": 10,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/brevo"
+    },
+    {
+      "service": "Constant Contact",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:spf.constantcontact.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 2,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/constant-contact"
+    },
+    {
+      "service": "Campaign Monitor",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:_spf.createsend.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 6,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/campaign-monitor"
+    },
+    {
+      "service": "GetResponse",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:_spf.getresponse.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 4,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/getresponse"
+    },
+    {
+      "service": "MailerLite",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:_spf.mlsend.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 2,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/mailerlite"
+    },
+    {
+      "service": "ActiveCampaign",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:emsd1.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 5,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/activecampaign"
+    },
+    {
+      "service": "AWeber",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:send.aweber.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 2,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/aweber"
+    },
+    {
+      "service": "SendPulse",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:mxsmtp.sendpulse.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 3,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/sendpulse"
+    },
+    {
+      "service": "Moosend",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:spfa.mailendo.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 8,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/moosend"
+    },
+    {
+      "service": "Zoho Campaigns",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:zcsend.net",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 7,
+        "ip6_ranges": 3,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/zoho-campaigns"
+    },
+    {
+      "service": "Adobe Marketo Engage",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:mktomail.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 12,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/marketo"
+    },
+    {
+      "service": "Salesforce Account Engagement (Pardot)",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:aspmx.pardot.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 6,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/pardot"
+    },
+    {
+      "service": "Benchmark Email",
+      "category": "Marketing / newsletters",
+      "spf_include": "include:bmsend.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 9,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/benchmark-email"
+    },
+    {
+      "service": "HubSpot",
+      "category": "Marketing / newsletters",
+      "spf_include": null,
+      "return_path": "own",
+      "measured": null,
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/hubspot"
+    },
+    {
+      "service": "Klaviyo",
+      "category": "Marketing / newsletters",
+      "spf_include": null,
+      "return_path": "none",
+      "measured": null,
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/klaviyo"
+    },
+    {
+      "service": "SendGrid",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:sendgrid.net",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 17,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/sendgrid"
+    },
+    {
+      "service": "Amazon SES",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:amazonses.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 13,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/amazon-ses"
+    },
+    {
+      "service": "Mailgun",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:mailgun.org",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 5,
+        "ip4_ranges": 23,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:eu.mailgun.org",
+          "label": "EU region",
+          "measured": {
+            "dns_lookups": 2,
+            "ip4_ranges": 11,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/mailgun"
+    },
+    {
+      "service": "Postmark",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:spf.mtasv.net",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 4,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/postmark"
+    },
+    {
+      "service": "Mailjet",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:spf.mailjet.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 5,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/mailjet"
+    },
+    {
+      "service": "SparkPost",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:sparkpostmail.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 0,
+        "ip6_ranges": 0,
+        "uses_macros": true
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/sparkpost"
+    },
+    {
+      "service": "Elastic Email",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:_spf.elasticemail.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 0,
+        "ip6_ranges": 0,
+        "uses_macros": true
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/elastic-email"
+    },
+    {
+      "service": "SMTP2GO",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:spf.smtp2go.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 10,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/smtp2go"
+    },
+    {
+      "service": "MailerSend",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:_spf.mailersend.net",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 1,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/mailersend"
+    },
+    {
+      "service": "Mailtrap",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:_spf.smtp.mailtrap.live",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 8,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/mailtrap"
+    },
+    {
+      "service": "SocketLabs",
+      "category": "Transactional (SMTP / API)",
+      "spf_include": "include:email-od.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 9,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/socketlabs"
+    },
+    {
+      "service": "Salesforce",
+      "category": "CRM and help desk",
+      "spf_include": "include:_spf.salesforce.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 0,
+        "ip6_ranges": 0,
+        "uses_macros": true
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/salesforce"
+    },
+    {
+      "service": "Zendesk",
+      "category": "CRM and help desk",
+      "spf_include": "include:mail.zendesk.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 5,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/zendesk"
+    },
+    {
+      "service": "Freshdesk",
+      "category": "CRM and help desk",
+      "spf_include": "include:email.freshdesk.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 7,
+        "ip4_ranges": 72,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/freshdesk"
+    },
+    {
+      "service": "Help Scout",
+      "category": "CRM and help desk",
+      "spf_include": "include:helpscoutemail.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 6,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/help-scout"
+    },
+    {
+      "service": "Intercom",
+      "category": "CRM and help desk",
+      "spf_include": null,
+      "return_path": "none",
+      "measured": null,
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/intercom"
+    },
+    {
+      "service": "Pipedrive",
+      "category": "CRM and help desk",
+      "spf_include": "include:_spf.pipedrive.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 6,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/pipedrive"
+    },
+    {
+      "service": "Odoo",
+      "category": "CRM and help desk",
+      "spf_include": "include:_spf.odoo.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 7,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/odoo"
+    },
+    {
+      "service": "Keap (Infusionsoft)",
+      "category": "CRM and help desk",
+      "spf_include": "include:infusionmail.com",
+      "return_path": "own",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 3,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/keap"
+    },
+    {
+      "service": "Atlassian (Jira, Confluence)",
+      "category": "CRM and help desk",
+      "spf_include": "include:_spf.atlassian.net",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 15,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/atlassian"
+    },
+    {
+      "service": "GoDaddy (Workspace / Microsoft 365)",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:secureserver.net",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 39,
+        "ip6_ranges": 5,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/godaddy"
+    },
+    {
+      "service": "IONOS",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:_spf-eu.ionos.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 7,
+        "ip6_ranges": 2,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:_spf-us.ionos.com",
+          "label": "US accounts",
+          "measured": {
+            "dns_lookups": 1,
+            "ip4_ranges": 2,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/ionos"
+    },
+    {
+      "service": "OVHcloud",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:mx.ovh.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 2,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/ovhcloud"
+    },
+    {
+      "service": "Hostinger",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:_spf.mail.hostinger.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 6,
+        "ip6_ranges": 2,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/hostinger"
+    },
+    {
+      "service": "Namecheap Private Email",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:spf.privateemail.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 4,
+        "ip4_ranges": 21,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/namecheap-private-email"
+    },
+    {
+      "service": "Cloudflare Email Routing",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:_spf.mx.cloudflare.net",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 1,
+        "ip6_ranges": 1,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/cloudflare-email-routing"
+    },
+    {
+      "service": "ImprovMX",
+      "category": "Hosting and domain providers",
+      "spf_include": "include:spf.improvmx.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 9,
+        "ip6_ranges": 1,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/improvmx"
+    },
+    {
+      "service": "Shopify",
+      "category": "Hosting and domain providers",
+      "spf_include": null,
+      "return_path": "none",
+      "measured": null,
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/shopify"
+    },
+    {
+      "service": "Mimecast",
+      "category": "Email security gateways",
+      "spf_include": "include:_netblocks.mimecast.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 9,
+        "ip4_ranges": 72,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:eu._netblocks.mimecast.com",
+          "label": "Europe region only",
+          "measured": {
+            "dns_lookups": 1,
+            "ip4_ranges": 15,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/mimecast"
+    },
+    {
+      "service": "Barracuda Email Protection",
+      "category": "Email security gateways",
+      "spf_include": "include:spf.ess.barracudanetworks.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 1,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/barracuda"
+    },
+    {
+      "service": "Natro",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spfcls.natrohost.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 10,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:_netblockshalon.natrohost.com",
+          "label": "Natro's outbound relays",
+          "measured": {
+            "dns_lookups": 3,
+            "ip4_ranges": 13,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/natro"
+    },
+    {
+      "service": "Güzel Hosting",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:relay.guzelhosting.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 4,
+        "ip4_ranges": 45,
+        "ip6_ranges": 4,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/guzel-hosting"
+    },
+    {
+      "service": "Turhost",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.turhost.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 9,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:_spf.trwww.com",
+          "label": "Same blocks, infrastructure name",
+          "measured": {
+            "dns_lookups": 1,
+            "ip4_ranges": 9,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        },
+        {
+          "include": "include:_spf2.trwww.com",
+          "label": "Newer server blocks",
+          "measured": {
+            "dns_lookups": 1,
+            "ip4_ranges": 9,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/turhost"
+    },
+    {
+      "service": "Uzman Posta",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.uzmanposta.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 19,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/uzman-posta"
+    },
+    {
+      "service": "İHS Telekom",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:spf.ihs.com.tr",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 14,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/ihs"
+    },
+    {
+      "service": "Türkticaret.net",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.turkticaret.net",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 15,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/turkticaret"
+    },
+    {
+      "service": "Alastyr",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.alastyr.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 4,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/alastyr"
+    },
+    {
+      "service": "Hosting.com.tr (Promail)",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.hosting.com.tr",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 1,
+        "ip4_ranges": 5,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [
+        {
+          "include": "include:_spf.promail.com.tr",
+          "label": "Promail name, same blocks",
+          "measured": {
+            "dns_lookups": 1,
+            "ip4_ranges": 5,
+            "ip6_ranges": 0,
+            "uses_macros": false
+          }
+        }
+      ],
+      "url": "https://mailvetted.com/spf-records/hosting-com-tr"
+    },
+    {
+      "service": "Doruknet",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:spf.doruk.net.tr",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 4,
+        "ip4_ranges": 7,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/doruknet"
+    },
+    {
+      "service": "Veridyen",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.protection.veridyen.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 6,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/veridyen"
+    },
+    {
+      "service": "Markum",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:spf.protection.markum.net",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 17,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/markum"
+    },
+    {
+      "service": "Yöncü",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:spf.yoncu.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 3,
+        "ip4_ranges": 4,
+        "ip6_ranges": 0,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/yoncu"
+    },
+    {
+      "service": "Netinternet",
+      "category": "Turkish hosting and business email",
+      "spf_include": "include:_spf.netinternetgw.com",
+      "return_path": "you",
+      "measured": {
+        "dns_lookups": 2,
+        "ip4_ranges": 13,
+        "ip6_ranges": 1,
+        "uses_macros": false
+      },
+      "regional_variants": [],
+      "url": "https://mailvetted.com/spf-records/netinternet"
+    }
+  ]
+}

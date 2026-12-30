@@ -1,0 +1,706 @@
+[
+  {
+    "service": "Google Workspace",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "google._domainkey",
+        "type": "TXT",
+        "value": "v=DKIM1; k=rsa; p=<public key generated in the Admin console>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://knowledge.workspace.google.com/admin/security/set-up-dkim"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Admin console (admin.google.com): Menu > Apps > Google Workspace > Gmail > Authenticate email. Pick the domain in \"Selected domain\" and create the key with Generate New Record; only a super admin can do this.",
+    "url": "https://mailvetted.com/dkim-setup/google-workspace"
+  },
+  {
+    "service": "Microsoft 365 (Exchange Online)",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "selector1._domainkey",
+        "type": "CNAME",
+        "value": "selector1-<your-domain-with-dashes>._domainkey.<tenant>.<partition>-v1.dkim.mail.microsoft"
+      },
+      {
+        "name": "selector2._domainkey",
+        "type": "CNAME",
+        "value": "selector2-<your-domain-with-dashes>._domainkey.<tenant>.<partition>-v1.dkim.mail.microsoft"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": [
+      "dkim.mail.microsoft",
+      "onmicrosoft.com"
+    ],
+    "key_bits": "1024 / 2048",
+    "alignment": "you",
+    "docs": [
+      "https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Microsoft Defender portal (security.microsoft.com): Email & collaboration > Policies & rules > Threat policies > Email authentication settings > DKIM tab. Clicking the domain opens a flyout with the CNAME values and a copy button.",
+    "url": "https://mailvetted.com/dkim-setup/microsoft-365"
+  },
+  {
+    "service": "Zoho Mail",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "<selector>._domainkey",
+        "type": "TXT",
+        "value": "v=DKIM1; k=rsa; p=<key generated in the Zoho admin console>"
+      }
+    ],
+    "selectors": [
+      "zoho"
+    ],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://www.zoho.com/mail/help/adminconsole/dkim-configuration.html"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Admin console (mailadmin.zoho.com) > Domains > your domain > Email Configuration tab > DKIM > Add. You type the selector name yourself (e.g. zoho) and choose the key length.",
+    "url": "https://mailvetted.com/dkim-setup/zoho-mail"
+  },
+  {
+    "service": "Yandex 360",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "mail._domainkey",
+        "type": "TXT",
+        "value": "v=DKIM1; k=rsa; t=s; p=<public key from the Domains page>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://yandex.com/support/business/domains/dns/dkim.html"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Yandex 360 for Business admin panel > Domains > \"Add DKIM\" next to the domain > \"Configure DKIM signature\". The public key is copied from this screen; the selector is always mail.",
+    "url": "https://mailvetted.com/dkim-setup/yandex-360"
+  },
+  {
+    "service": "Fastmail",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "fm1._domainkey",
+        "type": "CNAME",
+        "value": "fm1.<yourdomain>.dkim.fmhosted.com"
+      },
+      {
+        "name": "fm2._domainkey",
+        "type": "CNAME",
+        "value": "fm2.<yourdomain>.dkim.fmhosted.com"
+      },
+      {
+        "name": "fm3._domainkey",
+        "type": "CNAME",
+        "value": "fm3.<yourdomain>.dkim.fmhosted.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "dkim.fmhosted.com",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://www.fastmail.com/help/articles/360060591153",
+      "https://www.fastmail.com/help/articles/360058753394"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings > Domains. When you add a domain Fastmail opens a step-by-step setup guide and, if you manage DNS yourself, lists each record to add.",
+    "url": "https://mailvetted.com/dkim-setup/fastmail"
+  },
+  {
+    "service": "Proton Mail",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "protonmail._domainkey",
+        "type": "CNAME",
+        "value": "protonmail.domainkey.<id>.domains.proton.ch"
+      },
+      {
+        "name": "protonmail2._domainkey",
+        "type": "CNAME",
+        "value": "protonmail2.domainkey.<id>.domains.proton.ch"
+      },
+      {
+        "name": "protonmail3._domainkey",
+        "type": "CNAME",
+        "value": "protonmail3.domainkey.<id>.domains.proton.ch"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "domains.proton.ch",
+    "key_bits": "2048",
+    "alignment": "you",
+    "docs": [
+      "https://proton.me/support/anti-spoofing-custom-domain",
+      "https://proton.me/support/custom-domain"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings > All settings > Organization > Domain names > Review next to the domain in the Actions column > DKIM tab. The record names and values are shown in this wizard.",
+    "url": "https://mailvetted.com/dkim-setup/proton-mail"
+  },
+  {
+    "service": "iCloud Mail (iCloud+)",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "sig1._domainkey",
+        "type": "CNAME",
+        "value": "sig1.dkim.<yourdomain>.at.icloudmailadmin.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "icloudmailadmin.com",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://support.apple.com/en-us/102374"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "icloud.com/icloudplus > Custom Email Domain > Manage. The DNS records to add are shown during setup; after adding them you confirm with Verify on the iCloud Mail setup page.",
+    "url": "https://mailvetted.com/dkim-setup/icloud-mail"
+  },
+  {
+    "service": "Titan Email",
+    "category": "Business email (mailboxes)",
+    "records": [
+      {
+        "name": "<DNS Host Name from the Titan panel>",
+        "type": "TXT",
+        "value": "v=DKIM1; k=rsa; p=<TXT value from the Titan panel>"
+      }
+    ],
+    "selectors": [
+      "titan1"
+    ],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://support.titan.email/hc/en-us/articles/900006699683-Set-up-DKIM-Record"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Titan Email Control Panel > the \"Improve Email Reputation\" banner or the Email Reputation tab > Add under \"Add DKIM record\". The record name is shown as DNS Host Name and the value as TXT value.",
+    "url": "https://mailvetted.com/dkim-setup/titan-email"
+  },
+  {
+    "service": "Shopify",
+    "category": "Hosting and domain providers",
+    "records": [
+      {
+        "name": "<name shown in the Shopify admin>",
+        "type": "CNAME",
+        "value": "<value shown in the Shopify admin>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/setup-your-email"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings > Notifications > Sender email > Email domain authentication. For domains at Cloudflare, GoDaddy and IONOS choose \"Authenticate automatically\"; for others choose \"Manual setup\".",
+    "url": "https://mailvetted.com/dkim-setup/shopify"
+  },
+  {
+    "service": "Mailchimp",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "k2._domainkey",
+        "type": "CNAME",
+        "value": "dkim2.mcsv.net"
+      },
+      {
+        "name": "k3._domainkey",
+        "type": "CNAME",
+        "value": "dkim3.mcsv.net"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://mailchimp.com/help/set-up-email-domain-authentication/"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Profile icon (top right) > Account & billing > Domains tab. Once your domain is verified a \"Start authentication\" button appears next to it; pick your DNS provider and click Next to see the records to add.",
+    "url": "https://mailvetted.com/dkim-setup/mailchimp"
+  },
+  {
+    "service": "Brevo (Sendinblue)",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "brevo1._domainkey",
+        "type": "CNAME",
+        "value": "b1.<your-domain-with-dashes>.dkim.brevo.com"
+      },
+      {
+        "name": "brevo2._domainkey",
+        "type": "CNAME",
+        "value": "b2.<your-domain-with-dashes>.dkim.brevo.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "dkim.brevo.com",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://developers.brevo.com/docs/domain-authentication-and-verification",
+      "https://help.brevo.com/hc/en-us/articles/12163873383186"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings > Senders, Domains, IPs > Domains. Add your domain with \"Add a domain\"; Brevo offers automatic setup (for supported DNS providers) or \"Authenticate the domain yourself\" for manual setup.",
+    "url": "https://mailvetted.com/dkim-setup/brevo"
+  },
+  {
+    "service": "Klaviyo",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "km1._domainkey.<sending-subdomain>",
+        "type": "CNAME",
+        "value": "km1._domainkey.<account>.klaviyodns.com"
+      },
+      {
+        "name": "km2._domainkey.<sending-subdomain>",
+        "type": "CNAME",
+        "value": "km2._domainkey.<account>.klaviyodns.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "klaviyodns.com",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://help.klaviyo.com/hc/en-us/articles/115000357752"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Company name (bottom left) > Settings > Domains > Add domain. Only users with the Owner, Admin, Manager or Campaign Coordinator role can open this screen.",
+    "url": "https://mailvetted.com/dkim-setup/klaviyo"
+  },
+  {
+    "service": "HubSpot",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "hs1-<hubId>._domainkey",
+        "type": "CNAME",
+        "value": "<your-domain-with-dashes>.hs<n>a.dkim.hubspotemail.net"
+      },
+      {
+        "name": "hs2-<hubId>._domainkey",
+        "type": "CNAME",
+        "value": "<your-domain-with-dashes>.hs<n>b.dkim.hubspotemail.net"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "dkim.hubspotemail.net",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://knowledge.hubspot.com/marketing-email/manage-email-authentication-in-hubspot",
+      "https://knowledge.hubspot.com/cos-general/troubleshoot-your-email-sending-domain"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings (gear) > Content > Domains & URLs > Email Sending tab > Connect sending domain. After entering the sending address you choose \"Sign in with [provider]\" for automatic setup or manual setup.",
+    "url": "https://mailvetted.com/dkim-setup/hubspot"
+  },
+  {
+    "service": "ActiveCampaign",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "acdkim1._domainkey",
+        "type": "CNAME",
+        "value": "dkim.acdkim1.acems1.com"
+      },
+      {
+        "name": "acdkim2._domainkey",
+        "type": "CNAME",
+        "value": "dkim.acdkim2.acems1.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": "2048",
+    "alignment": "you",
+    "docs": [
+      "https://help.activecampaign.com/hc/en-us/articles/360015584680",
+      "https://help.activecampaign.com/hc/en-us/articles/206903370"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings (gear) > Advanced > Sending Domain section. For supported DNS providers \"Configure Domain\" adds the records for you; otherwise \"Set up manually\" shows the table.",
+    "url": "https://mailvetted.com/dkim-setup/activecampaign"
+  },
+  {
+    "service": "MailerLite",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "litesrv._domainkey",
+        "type": "CNAME",
+        "value": "litesrv._domainkey.mlsend.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://www.mailerlite.com/help/how-to-verify-and-authenticate-your-domain",
+      "https://www.mailerlite.com/help/how-to-authenticate-a-domain-with-cloudflare"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Account settings > Domains tab > \"+ Add sending domain\". After entering the address and saving you get Automatic (for partner DNS providers) or \"Authenticate manually\".",
+    "url": "https://mailvetted.com/dkim-setup/mailerlite"
+  },
+  {
+    "service": "Constant Contact",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "ctct1._domainkey",
+        "type": "CNAME",
+        "value": "100._domainkey.dkim1.ccsend.com"
+      },
+      {
+        "name": "ctct2._domainkey",
+        "type": "CNAME",
+        "value": "200._domainkey.dkim2.ccsend.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/39520-Set-Up-the-Self-Authentication-DKIM-Key-with-Your-Hosting-Provider?lang=en_US",
+      "https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/49735-Troubleshooting-email-authentication-using-CNAME?lang=en_US"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "The self-authentication flow in your account. After adding the records, the \"Check status\" button in the activation step reports each record as Not found / Invalid name / Invalid value.",
+    "url": "https://mailvetted.com/dkim-setup/constant-contact"
+  },
+  {
+    "service": "Campaign Monitor",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "cm._domainkey",
+        "type": "TXT",
+        "value": "k=rsa; p=<public key from Campaign Monitor>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": "1024",
+    "alignment": "you",
+    "docs": [
+      "https://help.campaignmonitor.com/s/article/manage-your-own-authentication",
+      "https://help.campaignmonitor.com/s/article/email-authentication-troubleshooting"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Profile picture > Account settings > Sending domains > \"Set up a sending domain\". Enter the full domain (e.g. mail.example.com) and click Continue; the records appear in the Value boxes.",
+    "url": "https://mailvetted.com/dkim-setup/campaign-monitor"
+  },
+  {
+    "service": "GetResponse",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "<selector>._domainkey",
+        "type": "TXT",
+        "value": "<DKIM key from the GetResponse pop-up>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "setup",
+    "docs": [
+      "https://www.getresponse.com/help/what-is-dkim-and-how-to-configure-it.html",
+      "https://www.getresponse.com/help/how-to-automatically-authenticate-your-domain-in-getresponse.html"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Profile > Emails and Domains > Email addresses tab > Actions (three dots) next to the domain > View TXT records > \"Authenticate your domain with DKIM\". The same menu also has Authenticate for automatic setup.",
+    "url": "https://mailvetted.com/dkim-setup/getresponse"
+  },
+  {
+    "service": "Zoho Campaigns",
+    "category": "Marketing / newsletters",
+    "records": [
+      {
+        "name": "<number>._domainkey",
+        "type": "TXT",
+        "value": "<DKIM value from the SPF/DKIM Setup screen>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://help.zoho.com/portal/en/kb/campaigns/getting-started-guide/articles/how-to-authenticate-email-domain",
+      "https://help.zoho.com/portal/en/kb/campaigns/deliverability-guide/domain-authentication/articles/how-to-setup-spf-and-dkim-txt-records-for-your-domain"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings > Domain Authentication (under Deliverability) > Setup on the domain's row. Only the organization's admin can open this screen; sender addresses are added under Settings > Manage Senders.",
+    "url": "https://mailvetted.com/dkim-setup/zoho-campaigns"
+  },
+  {
+    "service": "SendGrid (Twilio)",
+    "category": "Transactional (SMTP / API)",
+    "records": [
+      {
+        "name": "s1._domainkey",
+        "type": "CNAME",
+        "value": "s1.domainkey.u<id>.wl<id>.sendgrid.net"
+      },
+      {
+        "name": "s2._domainkey",
+        "type": "CNAME",
+        "value": "s2.domainkey.u<id>.wl<id>.sendgrid.net"
+      }
+    ],
+    "selectors": [
+      "m1"
+    ],
+    "cname_target_suffix": "sendgrid.net",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Settings > Sender Authentication > Domain Authentication > Get Started. After picking your DNS provider and setting Advanced Settings, Next opens the \"Install DNS Records\" screen with the records.",
+    "url": "https://mailvetted.com/dkim-setup/sendgrid"
+  },
+  {
+    "service": "Amazon SES",
+    "category": "Transactional (SMTP / API)",
+    "records": [
+      {
+        "name": "<key1>._domainkey",
+        "type": "CNAME",
+        "value": "<key1>.dkim.<region>.amazonses.com"
+      },
+      {
+        "name": "<key2>._domainkey",
+        "type": "CNAME",
+        "value": "<key2>.dkim.<region>.amazonses.com"
+      },
+      {
+        "name": "<key3>._domainkey",
+        "type": "CNAME",
+        "value": "<key3>.dkim.<region>.amazonses.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "amazonses.com",
+    "key_bits": "2048",
+    "alignment": "you",
+    "docs": [
+      "https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-dkim-easy.html",
+      "https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-dkim-bring-your-own.html"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "SES console > Configuration > Identities > Create identity (Domain) or an existing domain > Authentication tab > DomainKeys Identified Mail (DKIM) > Edit > Advanced DKIM settings. The records are under \"Publish DNS records\".",
+    "url": "https://mailvetted.com/dkim-setup/amazon-ses"
+  },
+  {
+    "service": "Mailgun",
+    "category": "Transactional (SMTP / API)",
+    "records": [
+      {
+        "name": "pdk1._domainkey.<sending-domain>",
+        "type": "CNAME",
+        "value": "pdk1._domainkey.<account>.dkim1.mailgun.com"
+      },
+      {
+        "name": "pdk2._domainkey.<sending-domain>",
+        "type": "CNAME",
+        "value": "pdk2._domainkey.<account>.dkim1.mailgun.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "mailgun.com",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://documentation.mailgun.com/docs/mailgun/user-manual/domains/dkim_security",
+      "https://documentation.mailgun.com/docs/mailgun/user-manual/domains/domains-verify"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Mailgun control panel > your sending domain > \"Domain Verification & DNS\". The sending domain is usually a subdomain like mg.example.com, and the records are listed for that name.",
+    "url": "https://mailvetted.com/dkim-setup/mailgun"
+  },
+  {
+    "service": "Postmark",
+    "category": "Transactional (SMTP / API)",
+    "records": [
+      {
+        "name": "<selector Postmark gives you>._domainkey",
+        "type": "TXT",
+        "value": "k=rsa; p=<public key from DNS Settings>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": "1024",
+    "alignment": "you",
+    "docs": [
+      "https://postmarkapp.com/support/article/1091-how-do-i-set-up-dkim-for-postmark",
+      "https://postmarkapp.com/support/article/1305-how-often-should-i-generate-a-new-dkim-key"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Sender Signatures tab > your domain > DNS Settings. Postmark generates the selector and key itself; renewing the key is done with Generate New on the same screen.",
+    "url": "https://mailvetted.com/dkim-setup/postmark"
+  },
+  {
+    "service": "MailerSend",
+    "category": "Transactional (SMTP / API)",
+    "records": [
+      {
+        "name": "<name 1 MailerSend gives you>._domainkey",
+        "type": "CNAME",
+        "value": "<value MailerSend gives you>"
+      },
+      {
+        "name": "<name 2 MailerSend gives you>._domainkey",
+        "type": "CNAME",
+        "value": "<value MailerSend gives you>"
+      }
+    ],
+    "selectors": [
+      "mlsend",
+      "mlsend2"
+    ],
+    "cname_target_suffix": "mailersend.net",
+    "key_bits": "2048",
+    "alignment": "you",
+    "docs": [
+      "https://www.mailersend.com/help/how-to-verify-and-authenticate-a-sending-domain"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Email > Domains > Add domain. The records are listed on the domain's DNS page; \"Forward instructions\" sends them straight to whoever manages your DNS.",
+    "url": "https://mailvetted.com/dkim-setup/mailersend"
+  },
+  {
+    "service": "SparkPost",
+    "category": "Transactional (SMTP / API)",
+    "records": [
+      {
+        "name": "<selector>._domainkey",
+        "type": "TXT",
+        "value": "v=DKIM1; k=rsa; h=sha256; p=<public key>"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": "2048",
+    "alignment": "you",
+    "docs": [
+      "https://developers.sparkpost.com/api/sending-domains/",
+      "https://bird.com/en-us/docs/guides/email/sending-domains"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Sending Domains: when you add a domain SparkPost generates the selector (e.g. scph0316) or uses one you provide (e.g. mkt2025). Old support pages now redirect to Bird's documentation.",
+    "url": "https://mailvetted.com/dkim-setup/sparkpost"
+  },
+  {
+    "service": "Zendesk",
+    "category": "CRM and help desk",
+    "records": [
+      {
+        "name": "zendesk1._domainkey",
+        "type": "CNAME",
+        "value": "zendesk1._domainkey.zendesk.com"
+      },
+      {
+        "name": "zendesk2._domainkey",
+        "type": "CNAME",
+        "value": "zendesk2._domainkey.zendesk.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": null,
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://support.zendesk.com/hc/en-us/articles/4408822303386-Digitally-signing-your-email-with-DKIM"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Admin Center > Channels > Talk and email > Email > Email settings. The \"Custom domain for DKIM\" option is here; don't select it before the CNAMEs appear in DNS.",
+    "url": "https://mailvetted.com/dkim-setup/zendesk"
+  },
+  {
+    "service": "Freshdesk",
+    "category": "CRM and help desk",
+    "records": [
+      {
+        "name": "<name Freshdesk gives you, e.g. fwdkim1>",
+        "type": "CNAME",
+        "value": "<value>.freshemail.io"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "freshemail.io",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://support.freshdesk.com/support/solutions/articles/223779"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Admin > Channels > Email > Advanced Settings > Configure DKIM. Expanding the domain shows the four CNAMEs to add; they're required if you use Freshdesk's default mail server.",
+    "url": "https://mailvetted.com/dkim-setup/freshdesk"
+  },
+  {
+    "service": "Salesforce",
+    "category": "CRM and help desk",
+    "records": [
+      {
+        "name": "<your-selector>._domainkey",
+        "type": "CNAME",
+        "value": "<your-selector>.<random>.custdkim.salesforce.com"
+      },
+      {
+        "name": "<backup-selector>._domainkey",
+        "type": "CNAME",
+        "value": "<backup-selector>.<random>.custdkim.salesforce.com"
+      }
+    ],
+    "selectors": [],
+    "cname_target_suffix": "custdkim.salesforce.com",
+    "key_bits": null,
+    "alignment": "you",
+    "docs": [
+      "https://help.salesforce.com/apex/HTViewSolution?id=000381186"
+    ],
+    "checked_on": "2026-12-19",
+    "where_in_panel": "Setup > type \"DKIM Keys\" in Quick Find > Create New Key. Once the key exists, the DKIM Key Details page shows the CNAME and Alternate CNAME values, and the Activate button.",
+    "url": "https://mailvetted.com/dkim-setup/salesforce"
+  }
+]

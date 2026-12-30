@@ -1,0 +1,70 @@
+service,category,spf_include,dns_lookups,ip4_ranges,ip6_ranges,return_path,url
+Google Workspace,Business email (mailboxes),include:_spf.google.com,1,4,6,you,https://mailvetted.com/spf-records/google-workspace
+Microsoft 365,Business email (mailboxes),include:spf.protection.outlook.com,1,6,5,you,https://mailvetted.com/spf-records/microsoft-365
+Zoho Mail,Business email (mailboxes),include:zohomail.com,2,9,0,you,https://mailvetted.com/spf-records/zoho-mail
+Yandex 360,Business email (mailboxes),include:_spf.yandex.net,8,19,5,you,https://mailvetted.com/spf-records/yandex-360
+Fastmail,Business email (mailboxes),include:spf.messagingengine.com,1,3,0,you,https://mailvetted.com/spf-records/fastmail
+Proton Mail,Business email (mailboxes),include:_spf.protonmail.ch,2,11,0,you,https://mailvetted.com/spf-records/proton-mail
+iCloud+ Mail,Business email (mailboxes),include:icloud.com,5,16,8,you,https://mailvetted.com/spf-records/icloud-mail
+Rackspace Email,Business email (mailboxes),include:emailsrvr.com,1,7,0,you,https://mailvetted.com/spf-records/rackspace-email
+Titan Email,Business email (mailboxes),include:spf.titan.email,4,66,0,you,https://mailvetted.com/spf-records/titan-email
+Mailchimp,Marketing / newsletters,include:servers.mcsv.net,1,3,0,own,https://mailvetted.com/spf-records/mailchimp
+Mailchimp Transactional (Mandrill),Transactional (SMTP / API),include:spf.mandrillapp.com,1,12,0,own,https://mailvetted.com/spf-records/mandrill
+Brevo (Sendinblue),Marketing / newsletters,include:spf.brevo.com,1,10,0,own,https://mailvetted.com/spf-records/brevo
+Constant Contact,Marketing / newsletters,include:spf.constantcontact.com,1,2,0,own,https://mailvetted.com/spf-records/constant-contact
+Campaign Monitor,Marketing / newsletters,include:_spf.createsend.com,1,6,0,own,https://mailvetted.com/spf-records/campaign-monitor
+GetResponse,Marketing / newsletters,include:_spf.getresponse.com,1,4,0,own,https://mailvetted.com/spf-records/getresponse
+MailerLite,Marketing / newsletters,include:_spf.mlsend.com,1,2,0,own,https://mailvetted.com/spf-records/mailerlite
+ActiveCampaign,Marketing / newsletters,include:emsd1.com,1,5,0,own,https://mailvetted.com/spf-records/activecampaign
+AWeber,Marketing / newsletters,include:send.aweber.com,1,2,0,own,https://mailvetted.com/spf-records/aweber
+SendPulse,Marketing / newsletters,include:mxsmtp.sendpulse.com,1,3,0,own,https://mailvetted.com/spf-records/sendpulse
+Moosend,Marketing / newsletters,include:spfa.mailendo.com,1,8,0,own,https://mailvetted.com/spf-records/moosend
+Zoho Campaigns,Marketing / newsletters,include:zcsend.net,1,7,3,own,https://mailvetted.com/spf-records/zoho-campaigns
+Adobe Marketo Engage,Marketing / newsletters,include:mktomail.com,1,12,0,own,https://mailvetted.com/spf-records/marketo
+Salesforce Account Engagement (Pardot),Marketing / newsletters,include:aspmx.pardot.com,2,6,0,own,https://mailvetted.com/spf-records/pardot
+Benchmark Email,Marketing / newsletters,include:bmsend.com,1,9,0,own,https://mailvetted.com/spf-records/benchmark-email
+HubSpot,Marketing / newsletters,,,,,own,https://mailvetted.com/spf-records/hubspot
+Klaviyo,Marketing / newsletters,,,,,none,https://mailvetted.com/spf-records/klaviyo
+SendGrid,Transactional (SMTP / API),include:sendgrid.net,2,17,0,own,https://mailvetted.com/spf-records/sendgrid
+Amazon SES,Transactional (SMTP / API),include:amazonses.com,1,13,0,own,https://mailvetted.com/spf-records/amazon-ses
+Mailgun,Transactional (SMTP / API),include:mailgun.org,5,23,0,own,https://mailvetted.com/spf-records/mailgun
+Postmark,Transactional (SMTP / API),include:spf.mtasv.net,1,4,0,own,https://mailvetted.com/spf-records/postmark
+Mailjet,Transactional (SMTP / API),include:spf.mailjet.com,1,5,0,own,https://mailvetted.com/spf-records/mailjet
+SparkPost,Transactional (SMTP / API),include:sparkpostmail.com,2,0,0,own,https://mailvetted.com/spf-records/sparkpost
+Elastic Email,Transactional (SMTP / API),include:_spf.elasticemail.com,2,0,0,own,https://mailvetted.com/spf-records/elastic-email
+SMTP2GO,Transactional (SMTP / API),include:spf.smtp2go.com,1,10,0,own,https://mailvetted.com/spf-records/smtp2go
+MailerSend,Transactional (SMTP / API),include:_spf.mailersend.net,1,1,0,own,https://mailvetted.com/spf-records/mailersend
+Mailtrap,Transactional (SMTP / API),include:_spf.smtp.mailtrap.live,1,8,0,own,https://mailvetted.com/spf-records/mailtrap
+SocketLabs,Transactional (SMTP / API),include:email-od.com,1,9,0,own,https://mailvetted.com/spf-records/socketlabs
+Salesforce,CRM and help desk,include:_spf.salesforce.com,2,0,0,you,https://mailvetted.com/spf-records/salesforce
+Zendesk,CRM and help desk,include:mail.zendesk.com,1,5,0,you,https://mailvetted.com/spf-records/zendesk
+Freshdesk,CRM and help desk,include:email.freshdesk.com,7,72,0,you,https://mailvetted.com/spf-records/freshdesk
+Help Scout,CRM and help desk,include:helpscoutemail.com,1,6,0,you,https://mailvetted.com/spf-records/help-scout
+Intercom,CRM and help desk,,,,,none,https://mailvetted.com/spf-records/intercom
+Pipedrive,CRM and help desk,include:_spf.pipedrive.com,2,6,0,you,https://mailvetted.com/spf-records/pipedrive
+Odoo,CRM and help desk,include:_spf.odoo.com,3,7,0,you,https://mailvetted.com/spf-records/odoo
+Keap (Infusionsoft),CRM and help desk,include:infusionmail.com,2,3,0,own,https://mailvetted.com/spf-records/keap
+"Atlassian (Jira, Confluence)",CRM and help desk,include:_spf.atlassian.net,2,15,0,you,https://mailvetted.com/spf-records/atlassian
+GoDaddy (Workspace / Microsoft 365),Hosting and domain providers,include:secureserver.net,3,39,5,you,https://mailvetted.com/spf-records/godaddy
+IONOS,Hosting and domain providers,include:_spf-eu.ionos.com,1,7,2,you,https://mailvetted.com/spf-records/ionos
+OVHcloud,Hosting and domain providers,include:mx.ovh.com,3,2,0,you,https://mailvetted.com/spf-records/ovhcloud
+Hostinger,Hosting and domain providers,include:_spf.mail.hostinger.com,3,6,2,you,https://mailvetted.com/spf-records/hostinger
+Namecheap Private Email,Hosting and domain providers,include:spf.privateemail.com,4,21,0,you,https://mailvetted.com/spf-records/namecheap-private-email
+Cloudflare Email Routing,Hosting and domain providers,include:_spf.mx.cloudflare.net,1,1,1,you,https://mailvetted.com/spf-records/cloudflare-email-routing
+ImprovMX,Hosting and domain providers,include:spf.improvmx.com,1,9,1,you,https://mailvetted.com/spf-records/improvmx
+Shopify,Hosting and domain providers,,,,,none,https://mailvetted.com/spf-records/shopify
+Mimecast,Email security gateways,include:_netblocks.mimecast.com,9,72,0,you,https://mailvetted.com/spf-records/mimecast
+Barracuda Email Protection,Email security gateways,include:spf.ess.barracudanetworks.com,1,1,0,you,https://mailvetted.com/spf-records/barracuda
+Natro,Turkish hosting and business email,include:_spfcls.natrohost.com,2,10,0,you,https://mailvetted.com/spf-records/natro
+Güzel Hosting,Turkish hosting and business email,include:relay.guzelhosting.com,4,45,4,you,https://mailvetted.com/spf-records/guzel-hosting
+Turhost,Turkish hosting and business email,include:_spf.turhost.com,3,9,0,you,https://mailvetted.com/spf-records/turhost
+Uzman Posta,Turkish hosting and business email,include:_spf.uzmanposta.com,3,19,0,you,https://mailvetted.com/spf-records/uzman-posta
+İHS Telekom,Turkish hosting and business email,include:spf.ihs.com.tr,1,14,0,you,https://mailvetted.com/spf-records/ihs
+Türkticaret.net,Turkish hosting and business email,include:_spf.turkticaret.net,3,15,0,you,https://mailvetted.com/spf-records/turkticaret
+Alastyr,Turkish hosting and business email,include:_spf.alastyr.com,1,4,0,you,https://mailvetted.com/spf-records/alastyr
+Hosting.com.tr (Promail),Turkish hosting and business email,include:_spf.hosting.com.tr,1,5,0,you,https://mailvetted.com/spf-records/hosting-com-tr
+Doruknet,Turkish hosting and business email,include:spf.doruk.net.tr,4,7,0,you,https://mailvetted.com/spf-records/doruknet
+Veridyen,Turkish hosting and business email,include:_spf.protection.veridyen.com,2,6,0,you,https://mailvetted.com/spf-records/veridyen
+Markum,Turkish hosting and business email,include:spf.protection.markum.net,2,17,0,you,https://mailvetted.com/spf-records/markum
+Yöncü,Turkish hosting and business email,include:spf.yoncu.com,3,4,0,you,https://mailvetted.com/spf-records/yoncu
+Netinternet,Turkish hosting and business email,include:_spf.netinternetgw.com,2,13,1,you,https://mailvetted.com/spf-records/netinternet
