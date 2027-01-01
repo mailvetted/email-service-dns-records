@@ -1,5 +1,5 @@
 {
-  "measured_on": "2026-12-30",
+  "measured_on": "2026-12-31",
   "lookup_limit": 10,
   "return_path_values": {
     "you": "mail leaves from your domain; SPF aligns for DMARC",
